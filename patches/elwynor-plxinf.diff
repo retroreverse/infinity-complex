@@ -1,0 +1,5 @@
+# Upstream Comparison Summary (plxinf)
+
+- Local source files (17): ELWIC.H, INF.C, INF.H, INFATTR.C, INFCMDS.C, INFCOMB.C, INFCOMP.C, INFDATA.C, INFINQ.C, INFITEM.C, INFOUT.C, INFPLACE.C, INFRCO.C, INFROUS.C, INFTIME.C, INFUT2.C, INFUTL.C
+- Upstream source files (19): PLXIATT.C, PLXICMB.C, PLXICMD.C, PLXICMP.C, PLXICOM.C, PLXIDEF.C, PLXIDEF.H, PLXIGLB.H, PLXIICO.C, PLXIINQ.C, PLXINF.C, PLXINF.H, PLXIOUT.C, PLXIRCO.C, PLXIROU.C, PLXISET.C, PLXITIM.C, PLXIUT2.C, PLXIUTL.C
+- Filenames differ between byte-exact reconstruction and upstream release; full upstream tree is preserved in `upstream-elwynor/`.
