@@ -37,4 +37,5 @@ if errorlevel 1 exit /b 1
 if errorlevel 1 exit /b 1
 %BC5%\BIN\TLINK32 -V3.10 -Tpd -ap -m -s -L%BC5%\LIB %BC5%\LIB\c0d32.obj obj\plxiatt.obj+obj\plxicmb.obj+obj\plxicmd.obj+obj\plxicmp.obj+obj\plxicom.obj+obj\plxidef.obj+obj\plxiico.obj+obj\plxiinq.obj+obj\plxinf.obj+obj\plxiout.obj+obj\plxirco.obj+obj\plxirou.obj+obj\plxitim.obj+obj\plxiut2.obj+obj\plxiutl.obj,out\PLXINF.DLL,out\PLXINF.MAP,%BC5%\LIB\cw32mti.lib+%BC5%\LIB\import32.lib+%WGDEV%\LIB\wgserver.lib+%WGDEV%\LIB\galgsbl.lib,PLXINF.DEF
 if errorlevel 1 exit /b 1
+if exist *.MSG %WGDEV%\BIN\WGSMSX.EXE *.MSG
 echo Built out\PLXINF.DLL
