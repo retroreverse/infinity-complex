@@ -56,3 +56,8 @@ Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `
 - **GitHub Fork Base:** `master` descends directly from `upstream/master` (`elwynor/plxinf` v6.1.0, AGPL-3.0).
 - **Upstream Correspondence:** `elwynor/plxinf` is Steve Neal's original 15-unit Parallax source (`PLXINF.MAK` matches the exact 15-unit link order of `ELWIC.DLL` 6.04), updated by Rick Hadsall (2021–2026) for WG3.2/V10 and renamed `ELWIC` -> `PLXINF` (v6.1.0).
 - **Byte-Exact Branch (`byte-exact` / tag `byte-exact-6.04`):** Branched directly from `upstream/master` for clean GitHub fork compatibility; holds the verified byte-exact `ELWIC.DLL` 6.04 (BC++ 3.0/3.1) build.
+
+## Release Notes (Patched / Dual-Platform)
+
+See [`RELEASE_NOTES.md`](./RELEASE_NOTES.md) for the full sysop changelog, bug fixes, and DOS/NT design choices.
+- **New Worldgroup 3.x NT Port:** Added Worldgroup 3.x NT build (`PLXINF.DLL`, 98,304 B) from official `elwynor/plxinf` v6.1.0 (AGPL-3.0); original 6.04 DOS byte-exact preserved on `byte-exact` branch.
