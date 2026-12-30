@@ -1,6 +1,0 @@
-; Filename: PLXINF_EXP.DEF
-LIBRARY PLXINF.DLL
-; *** Visual Studio 2019 EXPORT ALIASES ONLY ***
-; Module Description Here - Copyright (c) Skynet, Inc.
-EXPORTS
-	_init__plxinf=init__plxinf	@1

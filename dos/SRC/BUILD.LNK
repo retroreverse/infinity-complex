@@ -1,0 +1,20 @@
+%PHARLAP%\BC3\LIB\C0PHDLL  +
+inf           +
+inftime       +
+infinq        +
+infrco        +
+infitem       +
+infutl        +
+infcmds       +
+infattr       +
+infout        +
+infplace      +
+infcomp       +
+infcomb       +
+infrous       +
+infdata       +
+infut2
+..\elwic
+..\elwic /m
+%PHARLAP%\BC3\LIB\PHAPI GALIMP MSGIMP GSBLIMP /Twd /s /n
+..\elwic
