@@ -28,11 +28,11 @@ python3 build.py --target utils  # support utilities only
 
 Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `utils/`, or `docs/`.
 
-## Known Original Bugs & DOS/NT Divergences (For Future Light-Patch Pass)
+## Historical Bugs & DOS/NT Notes
 
-> Kept verbatim in this repository to preserve byte-exactness (`cmp -s` exit 0). Planned for cleanup in a future light-patch branch.
+> Original quirks are preserved on the `byte-exact` tag; all applied fixes are listed under **Release Notes** below.
 
-- **Obsidian DOS vs. NT Audit Findings (P0/P1/P2):**
+- **DOS vs. NT Audit Notes:**
   - **Elwynor v6.1.0 (`elwynor/plxinf`) fixes saved in `patches/`:** Renamed tag `ELWIC`→`PLXINF`; V10 read-only string literal fixes for `btuxmt()`/`btuxmn()` & DFA keys; null guard in `plxitim.c:303`; signed cast in `plxiinq.c:1117`.
   - **Still-present original Steve Neal bugs:** `plxicmp.c:630` (`if (entry.seclevel < 60) /* BUG SJN BAD */`), `plxitim.c:43` (`SHORT singing=0 /* BUG SJN */`), and `plxitim.c:303` `break` caveat.
 - **Upstream GitHub Release:** `main` is based directly on [`elwynor/plxinf`](https://github.com/elwynor/plxinf) with its official license preserved; byte-exact baseline is on branch `byte-exact` (tag `byte-exact-6.04`), and the diff is saved in `patches/elwynor-plxinf.diff`.
@@ -48,8 +48,6 @@ Original per-target handoff and recovery notes are preserved in `dos/`, `nt/`, `
     - Program text.** The module's strings are kept byte for byte, among them the developer's
     - Other build.** This package covers the DOS build for Major BBS 6.x only.
     - Run-time testing.** The built DLL was compared with the original byte by byte; it has not been
-
-
 
 ## Upstream Fork & Byte-Exact Derivation Notes
 
